@@ -1,0 +1,17 @@
+{
+  "name": "arcade-hub-realtime-server",
+  "version": "1.0.0",
+  "description": "Render Node.js + Socket.IO Real-Time Server for Arcade Hub by Bittuhere (Eaglercraft 26.4)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
